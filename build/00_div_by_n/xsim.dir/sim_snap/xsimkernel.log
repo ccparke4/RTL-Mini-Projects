@@ -1,7 +1,0 @@
-Running: xsim.dir/sim_snap/xsimk.exe -simmode gui -wdb sim_snap.wdb -simrunnum 0 -socket 62000
-Design successfully loaded
-Design Loading Memory Usage: 19744 KB (Peak: 19744 KB)
-Design Loading CPU Usage: 342 ms
-Simulation completed
-Simulation Memory Usage: 21000 KB (Peak: 21000 KB)
-Simulation CPU Usage: 749 ms

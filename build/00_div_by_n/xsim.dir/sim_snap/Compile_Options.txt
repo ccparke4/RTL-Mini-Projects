@@ -1,1 +1,0 @@
-"div_by_n_tb" -debug "typical" -s "sim_snap" -nolog 

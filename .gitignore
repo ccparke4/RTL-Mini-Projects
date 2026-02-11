@@ -1,0 +1,11 @@
+build/
+*.log
+*.jou
+*.pb
+*.wdb
+*.vcd
+*.str
+.Xil/
+xsim.dir/
+.DS_Store
+Thumbs.db
