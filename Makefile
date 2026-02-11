@@ -7,7 +7,7 @@
 #   make new NAME=my_design - Create new exercise
 #   make clean              - Clean all builds
 
-EXERCISES_DIR := exercises
+EXERCISES_DIR := practice
 BUILD_DIR     := build
 
 .PHONY: help
@@ -24,8 +24,8 @@ help:
 	@echo "  make clean          - Clean all builds"
 	@echo ""
 	@echo "Examples:"
-	@echo "  make run EX=01_div_by_n"
-	@echo "  make gui EX=01_div_by_n"
+	@echo "  make run EX=00_div_by_n"
+	@echo "  make gui EX=00_div_by_n"
 	@echo "  make new NAME=02_edge_detect"
 	@echo ""
 

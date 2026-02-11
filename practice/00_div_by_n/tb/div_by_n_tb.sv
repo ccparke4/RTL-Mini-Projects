@@ -1,6 +1,6 @@
 // Code your testbench here
 // or browse Examples
-module div_by_tb;
+module div_by_n_tb;
   logic clk;
   logic rstn;
   logic clk_div;
@@ -10,16 +10,16 @@ module div_by_tb;
   
   initial begin
     $dumpfile("waveform.vcd");
-    $dumpvars(0, div_by_tb);
+    $dumpvars(0, div_by_n_tb);
     rstn = 0;
-    #10;
+    #5;
     rstn = 1;
     
     #200;
     $finish;
   end
   
-  div_by_N #(.N_DIV(5)) dut (
+  div_by_n #(.N_DIV(5)) dut (
     .clk(clk),
     .rstn(rstn),
     .clk_div(clk_div)

@@ -1,4 +1,4 @@
-module div_by_N #(
+module div_by_n #(
   parameter N_DIV = 5
 )(
   input  clk,
